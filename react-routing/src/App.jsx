@@ -4,6 +4,9 @@ import Home from "./pages/Home"
 import About from "./pages/About"
 import Product from "./pages/Product"
 import Contact from "./pages/Contact"
+import Users from "./pages/Users"
+import Login from "./pages/Login"
+import Dashboard from "./pages/Dashboard"
 
 const App = () => {
   return (
@@ -20,6 +23,11 @@ const App = () => {
         <Route path="/about" element={<About/>} />
         <Route path="/product" element={<Product/>} />
         <Route path="/contact" element={<Contact/>} />
+        <Route path="/user/:name" element={<Users/>} />
+        <Route path="/login" element={<Login/>} />
+        <Route path="/Dashboard" element={<Dashboard/>}/>
+
+
 
       </Routes>
 
