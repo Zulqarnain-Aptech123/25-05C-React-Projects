@@ -7,6 +7,9 @@ import Contact from "./pages/Contact"
 import Users from "./pages/Users"
 import Login from "./pages/Login"
 import Dashboard from "./pages/Dashboard"
+import Profile from "./pages/Profile"
+import Settings from "./pages/Settings"
+import NotFound from "./pages/NotFound"
 
 const App = () => {
   return (
@@ -17,15 +20,18 @@ const App = () => {
     <div className="NavBar">
 
       <Navbar/>
-
       <Routes>
         <Route path="/" element={<Home/>} />
         <Route path="/about" element={<About/>} />
         <Route path="/product" element={<Product/>} />
         <Route path="/contact" element={<Contact/>} />
-        <Route path="/user/:name" element={<Users/>} />
+        {/* <Route path="/user/:name" element={<Users/>} /> */}
         <Route path="/login" element={<Login/>} />
         <Route path="/Dashboard" element={<Dashboard/>}/>
+        <Route path="/Dashboard/profile" element={<Profile/>}/>
+        <Route path="/dashboard/settings" element={<Settings/>} />\
+        <Route path="/dashboard/users" element= {<Users/>} />
+        <Route path="*"element= {<NotFound/>} />
 
 
 

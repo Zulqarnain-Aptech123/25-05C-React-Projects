@@ -8,8 +8,8 @@ const Login = () => {
   const [password, setPassword] = useState('')
 
   const handleSubmit = (event) => {
+    localStorage.setItem("Islogin","true")
     event.preventDefault()
-    alert("Form Submitted...");
     navigate("/dashboard")
   }
 
